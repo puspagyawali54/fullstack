@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+   <!-- //navigation Bar -->
+    <header class="navbar">
+        <!-- <a href="#" class="logo" >urban Cafe</a> -->
+        <div class="logo">URBAN CAFE</div>
+        <nav class="list" id="nav-link">
+           
+                <a href="#home" >Home</a>
+                <a href="#menu" >Menu</a>
+                <a href="#aboutus" >About us </a>
+               <a href="#contactus" >Contact us</a>
+
+               
+               <!-- <div id="home"></div>
+               <div id="Menu"></div>
+               <div id="Aboutus"></div>
+               <div id="Contactus"></div> -->
+            
+        </nav>
+
+    </header>
+    <section class="hero" id="home">
+        <!-- <div class="image">
+            <img src="hero imge.jpg"> -->
+            
+            <h1> welcome to the Cafe . hope you gonna have some good time here</h1>
+             <button> Order Now</button>
+        
+        <!-- </div> -->
+    </section>
+
+
+    <!-- //menu section -->
+  <section class="Menu" id="menu">
+    <h2> our menu </h2>
+
+    <div class="menu-container">
+        <div class="card">
+            <img src="coffee.jpg" alt="coffee">
+            <h3>Coffee</h3>
+            <p> Fresh brewed hot coffee</p>
+        </div>
+
+<div class="card">
+            <img src="momo.jpg" alt="momo">
+            <h3>momo</h3>
+            <p> juicy and tastey momo</p>
+
+        </div>
+<div class="card">
+            <img src="pizza.jpg" alt="momo">
+            <h3>pizza</h3>
+            <p>cheesy and tastey pizza  </p>
+        </div>
+    </div>
+  </section>
+
+  <!-- about section -->
+
+
+  <section class="aboutus" id="aboutus">
+    <h2>About us </h2>
+    <p>
+        welcome to urban cafe- your cozy corner for premimum cafe,delicious snacks and relaxing vibes. 
+    </p>
+    <p>
+        we use high quality of beans that are produced in nepal.
+    </p>
+    <p>
+        📍 located in the heart of or city-butwal
+    </p>
+  </section>
+
+
+  <section class="contactus" id="contactus">
+    <h2> Contact Us</h2>
+    <p> we'd love to hea from you. send us a message!</p>
+  </section>
+
+<!-- 
+  form section -->
+  <form>
+    <input type="text" placeholder="your name" required>
+    <input type="email" placeholder="your email" required>
+    <input type="text" placeholder="subject">
+    <textarea placeholder="your message" rows="5"></textarea>
+  <button type="submit">send message</button>
+</form>
+
+
+
+
+
+<div>
+    <footer>
+    copywright 2026 all right
+    </footer>
+</div>
+
+
+
+
+<script src="main.js">
+const toggle=document.getElementById("menu-toggle");
+const nav= document.getElementById("nav-link");
+toggle.addEventListener("click",()=>{
+    nav.classList.toggle("active");
+
+})
+
+
+</script>
+</body>
+</html>

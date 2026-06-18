@@ -1,0 +1,245 @@
+.navbar{
+    display: flex;
+    background-color:rgba(0, 0, 0, 0.795);
+    justify-content:space-between;
+    align-items: center;
+    height: 40px;
+    padding:10px 30px;
+    position:sticky;
+    top: 0;
+    z-index: 1000;
+    size-adjust: inherit;
+
+}
+.navbar a:hover{
+    color: #f4a261;
+}
+
+
+
+
+
+.logo{
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    position: sticky;
+
+}
+.hero{
+   height: 80vh;
+   font-size: 20px;
+   padding:0 20px;
+   margin: 0px;
+   position: relative;
+   background: url(hero\ imge.jpg) no-repeat center center/cover;
+
+}
+
+
+
+.list{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+
+}
+.navbar a{
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+@media(max-width:768px){
+    .navbar{
+        flex-direction: column;
+        height: auto;
+        padding:10px;
+
+    }
+    .list{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        display: none;
+        transition: 1s ease;
+    
+    }
+
+        .hero h1{
+            color: white;
+            align-items: center;
+            text-wrap: inherit;
+        }
+
+    }
+
+
+
+
+.hero h1 {
+    font-size: 25px;
+    font-display: auto;
+    color: white;
+    position:relative;
+    text-align: center;
+    padding: 0 20px ;
+    margin: 10px;
+
+}
+  .hero button{
+    border-radius: 20px;
+    background-color: #f4a261;
+    position:absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 50px;
+    padding: 10px 20px;
+    
+ }
+ .hero button:hover{
+    cursor: pointer;
+
+    transition: 0.3s;
+    background-color: darkorange;
+ }
+
+ .menu{
+    background-color: #f5f5f5;
+    text-align: center;
+    left: 50%;
+    padding: 40px 20px;
+    overflow: auto;
+
+ }
+
+  h2{
+    margin-bottom: 20px;
+    text-align: center;
+    left: 50%;
+
+
+ }
+
+ .menu-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+ }
+
+ .card{
+    background: white;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgb(0, 0,0,0.1);
+    padding-bottom: 15px;
+    transition: 0.3s;
+
+ }
+ .card img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    height: 130px;
+    object-fit: cover;
+
+ }
+
+ .card h3{
+    margin: 10px 0 5px;
+ }
+
+ .card p{
+    font-size: 13px;
+    color: gray;
+
+ }
+ .card:hover{
+    transform: translate(-5px);
+    cursor: pointer;
+ }
+ .about{
+    background: #eaeaea;
+    padding: 40px 20px ;
+    text-align: center;
+
+}
+
+.about h2{
+    margin-bottom: 15px;
+    text-align:justify;
+    
+
+}
+
+.aboutus p{
+    max-width: 700px;
+    margin: 10px auto;
+    font-size: 16px;
+    color: #333;
+    text-align:center;
+}
+
+.contact{
+    background: #f5f5f5;
+    text-align: center;
+    padding: 40px 20px;
+
+}
+
+.contactus h2{
+    margin-bottom: 10px;
+}
+.contactus p{
+    margin-bottom: 20px;
+    font-size: 16px;
+    text-align: center;
+
+
+}
+
+form{
+    max-width: 400px;
+    margin: auto;
+
+}
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+form button{
+    max-width: 400px;
+     width: 200%;
+    margin: 20px;
+    padding:10px 20x;
+    background-color: oraange;
+    color: white;
+    background: #f4a261;
+    border-radius: 5px;
+    cursor: pointer;
+    left: 50%;
+    
+
+
+}
+
+form button:hover{
+    background: darkorange;
+}
+
+
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
